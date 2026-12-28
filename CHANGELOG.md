@@ -4,6 +4,8 @@
 
 ## [Unreleased]
 
+## 1.0.0 - 2026-12-28
+
 ### Added
 
 - ANSI console and terminal color palette, so the run console no longer falls back to Darcula colors
