@@ -192,16 +192,9 @@ jobs:
         with:
           cache-cleanup: always
 
-      # Cache Plugin Verifier IDEs
-      - name: Setup Plugin Verifier IDEs Cache
-        uses: actions/cache@v5
-        with:
-          path: ~/.pluginVerifier/ides
-          key: plugin-verifier-${{ hashFiles('build.gradle.kts', 'gradle.properties') }}
-
       # Run Verify Plugin task and IntelliJ Plugin Verifier tool
       - name: Run Plugin Verification tasks
-        run: ./gradlew verifyPlugin -Dplugin.verifier.home.dir=$HOME/.pluginVerifier
+        run: ./gradlew verifyPlugin
 
       # Collect Plugin Verifier Result
       - name: Collect Plugin Verifier Result
