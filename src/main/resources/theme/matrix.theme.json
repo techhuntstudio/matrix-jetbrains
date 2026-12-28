@@ -10,7 +10,7 @@
     "cursor.text": "#101317",
     "cursor.cursor": "#87BDEC",
     "selection.foreground": "#101317",
-    "selection.background": "#5FB0FC",
+    "selection.background": "#37D99E",
     "normal.black": "#23262A",
     "normal.red": "#E87979",
     "normal.green": "#37D99E",
@@ -32,28 +32,32 @@
     "dim.green": "#2FB183",
     "dim.yellow": "#BAAD71",
     "dim.blue": "#4F91CE",
-    "dim.magenta": "#9F7DB1"
+    "dim.magenta": "#9F7DB1",
+    "surface.background": "#161A1F",
+    "border.color": "#2B2E32",
+    "selection.soft": "#1F4237",
+    "foreground.muted": "#8D9199"
   },
   "ui": {
     "*": {
       "arc": "7",
       "background": "primary.background",
       "foreground": "primary.foreground",
-      "borderColor": "primary.background",
-      "disabledBackground": "primary.background",
+      "borderColor": "border.color",
+      "disabledBackground": "surface.background",
       "inactiveBackground": "primary.background",
-      "selectionBackground": "selection.background",
-      "selectionForeground": "selection.foreground",
-      "selectionInactiveBackground": "primary.background",
+      "selectionBackground": "selection.soft",
+      "selectionForeground": "primary.foreground",
+      "selectionInactiveBackground": "selection.soft",
       "selectionInactiveForeground": "primary.foreground",
-      "separatorColor": "primary.background"
+      "separatorColor": "border.color"
     },
     "ActionButton": {
       "hoverBackground": "hover.background",
       "hoverBorderColor": "hover.background",
       "pressedBackground": "hover.background",
       "pressedBorderColor": "hover.background",
-      "separatorColor": "primary.background"
+      "separatorColor": "border.color"
     },
     "Banner": {
       "successBackground": "primary.background",
@@ -85,8 +89,8 @@
       "iconBackground": "normal.green"
     },
     "Borders": {
-      "ContrastBorderColor": "primary.background",
-      "color": "primary.background"
+      "ContrastBorderColor": "border.color",
+      "color": "border.color"
     },
     "Button": {
       "default": {
@@ -96,16 +100,16 @@
         "endBorderColor": "normal.green",
         "focusColor": "bright.green",
         "focusedBorderColor": "bright.green",
-        "foreground": "primary.foreground"
+        "foreground": "cursor.text"
       },
       "background": "primary.background",
       "disabledBorderColor": "primary.foreground",
-      "startBackground": "dim.green",
-      "endBackground": "dim.green",
+      "startBackground": "surface.background",
+      "endBackground": "surface.background",
       "startBorderColor": "dim.green",
       "endBorderColor": "dim.green",
       "focusedBorderColor": "dim.green",
-      "foreground": "cursor.text"
+      "foreground": "primary.foreground"
     },
     "CheckBox": {
       "background": "primary.background",
@@ -122,16 +126,16 @@
       },
       "modifiedItemForeground": "primary.foreground",
       "nonEditableBackground": "dim.green",
-      "selectionBackground": "primary.background",
-      "selectionForeground": "primary.background",
+      "selectionBackground": "selection.soft",
+      "selectionForeground": "primary.foreground",
       "disabledForeground": "primary.foreground",
       "background": "primary.background",
       "foreground": "primary.foreground"
     },
     "CompletionPopup": {
-      "matchForeground": "primary.foreground",
-      "selectionBackground": "primary.background",
-      "selectionInactiveBackground": "primary.background"
+      "matchForeground": "normal.green",
+      "selectionBackground": "selection.soft",
+      "selectionInactiveBackground": "selection.soft"
     },
     "Component": {
       "borderColor": "primary.background",
@@ -146,7 +150,7 @@
     },
     "Counter": {
       "background": "normal.green",
-      "foreground": "primary.foreground"
+      "foreground": "cursor.text"
     },
     "DefaultTabs": {
       "hoverBackground": "hover.background"
@@ -159,11 +163,11 @@
     },
     "Editor": {
       "Toolbar": {
-        "borderColor": "primary.background"
+        "borderColor": "border.color"
       },
       "background": "primary.background",
       "foreground": "primary.foreground",
-      "shortcutForeground": "primary.background"
+      "shortcutForeground": "foreground.muted"
     },
     "EditorPane": {
       "background": "primary.background",
@@ -177,7 +181,7 @@
       "hoverBackground": "hover.background",
       "inactiveHoverBackground": "normal.red",
       "inactiveUnderlineColor": "normal.green",
-      "underTabsBorderColor": "primary.background",
+      "underTabsBorderColor": "border.color",
       "underlineArc": 4,
       "underlineColor": "normal.green",
       "underlineHeight": 4,
@@ -186,12 +190,12 @@
       "unselectedBlend": 0.7
     },
     "FileColor": {
-      "Blue": "dim.blue",
-      "Green": "hover.background",
-      "Orange": "dim.magenta",
-      "Rose": "dim.red",
-      "Violet": "dim.magenta",
-      "Yellow": "hover.background"
+      "Blue": "#5FB0FC2E",
+      "Green": "#37D99E2E",
+      "Orange": "#E5A35F2E",
+      "Rose": "#E879792E",
+      "Violet": "#C397D82E",
+      "Yellow": "#E5D4872E"
     },
     "Label": {
       "background": "primary.background",
@@ -199,7 +203,7 @@
       "selectedForeground": "primary.foreground"
     },
     "Link": {
-      "activeForeground": "dim.white",
+      "activeForeground": "normal.white",
       "hoverForeground": "normal.blue",
       "pressedForeground": "bright.green",
       "visitedForeground": "normal.magenta"
@@ -214,25 +218,25 @@
       "border": "4,0,4,0",
       "hoverBackground": "dim.green",
       "rowHeight": "24",
-      "selectionForeground": "primary.background",
-      "selectionBackground": "normal.green",
-      "selectionInactiveBackground": "primary.background"
+      "selectionForeground": "primary.foreground",
+      "selectionBackground": "selection.soft",
+      "selectionInactiveBackground": "hover.background"
     },
     "MainToolbar": {
       "Dropdown": {
         "hoverBackground": "hover.background",
         "maxWidth": 350,
-        "pressedBackground": "dim.green"
+        "pressedBackground": "selection.soft"
       },
       "Icon": {
-        "hoverForeground": "primary.background",
+        "hoverForeground": "primary.foreground",
         "hoverBackground": "hover.background",
         "insets": "5,5,5,5",
         "pressedBackground": "dim.green"
       },
-      "background": "primary.background",
+      "background": "surface.background",
       "foreground": "primary.foreground",
-      "inactiveBackground": "primary.background"
+      "inactiveBackground": "surface.background"
     },
     "MemoryIndicator": {
       "allocatedBackground": "hover.background",
@@ -251,7 +255,7 @@
         "warningForeground": "normal.yellow"
       },
       "background": "primary.background",
-      "borderColor": "primary.background",
+      "borderColor": "border.color",
       "errorBackground": "primary.background",
       "errorBorderColor": "primary.background",
       "errorForeground": "normal.red"
@@ -281,7 +285,7 @@
         "installForeground": "primary.foreground",
         "updateBackground": "normal.green",
         "updateBorderColor": "primary.background",
-        "updateForeground": "primary.foreground"
+        "updateForeground": "cursor.text"
       },
       "SearchField": {
         "background": "primary.background"
@@ -305,21 +309,20 @@
         "fontSizeOffset": -1,
         "foreground": "primary.foreground",
         "borderColor": "primary.background"
-
       },
       "Header": {
-        "activeBackground": "primary.background",
+        "activeBackground": "surface.background",
         "activeForeground": "primary.foreground",
-        "inactiveBackground": "primary.foreground"
+        "inactiveBackground": "surface.background"
       },
       "Toolbar": {
-        "background": "primary.foreground"
+        "background": "surface.background"
       },
-      "borderColor": "primary.background",
+      "borderColor": "border.color",
       "borderWidth": 1,
-      "inactiveBorderColor": "primary.background",
+      "inactiveBorderColor": "border.color",
       "paintBorder": true,
-      "separatorColor": "primary.background"
+      "separatorColor": "border.color"
     },
     "ProgressBar": {
       "failedColor": "normal.red",
@@ -341,7 +344,7 @@
       "foreground": "primary.foreground",
       "iconColor": "primary.foreground",
       "pressedBackground": "hover.background",
-      "separatorColor": "primary.background",
+      "separatorColor": "border.color",
       "stopBackground": "normal.red"
     },
     "ScrollBar": {
@@ -354,7 +357,7 @@
     },
     "ScrollPane": {
       "background": "primary.background",
-      "foreground":"primary.foreground"
+      "foreground": "primary.foreground"
     },
     "SearchEverywhere": {
       "SearchField": {
@@ -370,7 +373,7 @@
       "endBackground": "normal.green"
     },
     "Separator": {
-      "separatorColor": "primary.background"
+      "separatorColor": "border.color"
     },
     "SidePanel": {
       "background": "primary.background"
@@ -382,8 +385,8 @@
       "Breadcrumbs": {
         "chevronInset": 0
       },
-      "background": "primary.background",
-      "borderColor": "primary.background",
+      "background": "surface.background",
+      "borderColor": "border.color",
       "Widget": {
         "hoverBackground": "hover.background"
       }
@@ -400,11 +403,11 @@
     },
     "Table": {
       "gridColor": "dim.green",
-      "hoverBackground": "primary.background",
+      "hoverBackground": "hover.background",
       "lightSelectionBackground": "primary.background"
     },
     "TableHeader": {
-      "bottomSeparatorColor": "primary.background"
+      "bottomSeparatorColor": "border.color"
     },
     "TextArea": {
       "background": "primary.background"
@@ -413,8 +416,8 @@
       "background": "primary.background",
       "foreground": "primary.foreground",
       "highlight": "normal.yellow",
-      "selectionForeground": "primary.foreground",
-      "selectionBackground": "primary.background"
+      "selectionForeground": "selection.foreground",
+      "selectionBackground": "selection.background"
     },
     "ToggleButton": {
       "buttonColor": "primary.foreground",
@@ -434,17 +437,18 @@
         "selectedForeground": "normal.green"
       },
       "Header": {
-        "background": "primary.background",
+        "background": "surface.background",
         "foreground": "primary.foreground",
-        "borderColor": "primary.background",
-        "inactiveBackground": "primary.background"
+        "borderColor": "border.color",
+        "inactiveBackground": "surface.background"
       },
       "HeaderTab": {
-        "hoverBackground": "normal.green",
+        "hoverBackground": "hover.background",
         "inactiveUnderlineColor": "cursor.text",
         "underlineColor": "normal.green",
         "underlineHeight": 1,
-        "underlinedTabForeground": "primary.foreground"
+        "underlinedTabForeground": "primary.foreground",
+        "hoverInactiveBackground": "hover.background"
       },
       "background": "primary.background"
     },
@@ -455,10 +459,10 @@
       "hoverBackground": "hover.background",
       "hoverInactiveBackground": "hover.background",
       "rowHeight": 24,
-      "modifiedItemForeground": "hover.background",
-      "selectionBackground": "normal.green",
-      "selectionForeground": "selection.foreground",
-      "selectionInactiveBackground": "dim.green"
+      "modifiedItemForeground": "normal.green",
+      "selectionBackground": "selection.soft",
+      "selectionForeground": "primary.foreground",
+      "selectionInactiveBackground": "hover.background"
     },
     "UiDesigner": {
       "Panel": {
@@ -479,7 +483,7 @@
     "VersionControl": {
       "FileHistory": {
         "Commit": {
-          "selectedBranchBackground": "normal.green"
+          "selectedBranchBackground": "selection.soft"
         }
       },
       "GitLog": {
@@ -496,10 +500,10 @@
           },
           "currentBranchBackground": "primary.background",
           "hoveredBackground": "hover.background",
-          "selectionBackground": "normal.green",
-          "selectionForeground": "primary.background",
+          "selectionBackground": "selection.soft",
+          "selectionForeground": "primary.foreground",
           "selectionInactiveBackground": "hover.background",
-          "selectionInactiveForeground": "primary.background"
+          "selectionInactiveForeground": "primary.foreground"
         }
       },
       "RefLabel": {

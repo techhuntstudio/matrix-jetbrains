@@ -9,8 +9,6 @@
     </metaInfo>
     <option name="LINE_SPACING" value="1.2" />
     <option name="EDITOR_FONT_SIZE" value="13" />
-    <option name="EDITOR_FONT_NAME" value="BitstromWera Nerd Font Propo" />
-    <option name="CONSOLE_FONT_NAME" value="BitstromWera Nerd Font Propo" />
     <colors>
         <option name="ADDED_LINES_COLOR" value="37d993" />
         <option name="ANNOTATIONS_COLOR" value="8d9199" />
@@ -22,7 +20,7 @@
         <option name="DIFF_SEPARATORS_BACKGROUND" value="2b2d30" />
         <option name="DOCUMENTATION_COLOR" value="2b2d30" />
         <option name="DOC_COMMENT_GUIDE" value="394d3f" />
-        <option name="DOC_COMMENT_LINK" value="45484c" />
+        <option name="DOC_COMMENT_LINK" value="7a7e85" />
         <option name="ERROR_HINT" value="402929" />
         <option name="FILESTATUS_ADDED" value="73bd79" />
         <option name="FILESTATUS_COPIED" value="73bd79" />
@@ -61,6 +59,8 @@
         <option name="RECENT_LOCATIONS_SELECTION" value="2b2d30" />
         <option name="RIGHT_MARGIN_COLOR" value="393b40" />
         <option name="SELECTED_INDENT_GUIDE" value="666870" />
+        <option name="SELECTION_BACKGROUND" value="1f4237" />
+        <option name="INACTIVE_SELECTION_BACKGROUND" value="1a2e29" />
         <option name="ScrollBar.Mac.hoverThumbColor" value="ffffff4d" />
         <option name="ScrollBar.Mac.thumbColor" value="ffffff26" />
         <option name="VCS_ANNOTATIONS_COLOR_1" value="2f5194" />
@@ -121,9 +121,89 @@
                 <option name="EFFECT_COLOR" value="868a91" />
             </value>
         </option>
+        <option name="CONSOLE_BLACK_OUTPUT">
+            <value>
+                <option name="FOREGROUND" value="6f737a" />
+            </value>
+        </option>
+        <option name="CONSOLE_DARKGRAY_OUTPUT">
+            <value>
+                <option name="FOREGROUND" value="868a91" />
+            </value>
+        </option>
+        <option name="CONSOLE_GRAY_OUTPUT">
+            <value>
+                <option name="FOREGROUND" value="9da0a8" />
+            </value>
+        </option>
+        <option name="CONSOLE_WHITE_OUTPUT">
+            <value>
+                <option name="FOREGROUND" value="cbcbcc" />
+            </value>
+        </option>
+        <option name="CONSOLE_RED_OUTPUT">
+            <value>
+                <option name="FOREGROUND" value="e87979" />
+            </value>
+        </option>
+        <option name="CONSOLE_RED_BRIGHT_OUTPUT">
+            <value>
+                <option name="FOREGROUND" value="ef9a9a" />
+            </value>
+        </option>
+        <option name="CONSOLE_GREEN_OUTPUT">
+            <value>
+                <option name="FOREGROUND" value="37d99e" />
+            </value>
+        </option>
+        <option name="CONSOLE_GREEN_BRIGHT_OUTPUT">
+            <value>
+                <option name="FOREGROUND" value="56d8a9" />
+            </value>
+        </option>
+        <option name="CONSOLE_YELLOW_OUTPUT">
+            <value>
+                <option name="FOREGROUND" value="e5d487" />
+            </value>
+        </option>
+        <option name="CONSOLE_YELLOW_BRIGHT_OUTPUT">
+            <value>
+                <option name="FOREGROUND" value="efe2a0" />
+            </value>
+        </option>
+        <option name="CONSOLE_BLUE_OUTPUT">
+            <value>
+                <option name="FOREGROUND" value="5fb0fc" />
+            </value>
+        </option>
+        <option name="CONSOLE_BLUE_BRIGHT_OUTPUT">
+            <value>
+                <option name="FOREGROUND" value="8cc6fd" />
+            </value>
+        </option>
+        <option name="CONSOLE_MAGENTA_OUTPUT">
+            <value>
+                <option name="FOREGROUND" value="c397d8" />
+            </value>
+        </option>
+        <option name="CONSOLE_MAGENTA_BRIGHT_OUTPUT">
+            <value>
+                <option name="FOREGROUND" value="d3b3e4" />
+            </value>
+        </option>
+        <option name="CONSOLE_CYAN_OUTPUT">
+            <value>
+                <option name="FOREGROUND" value="5ad4e6" />
+            </value>
+        </option>
+        <option name="CONSOLE_CYAN_BRIGHT_OUTPUT">
+            <value>
+                <option name="FOREGROUND" value="8ee3f0" />
+            </value>
+        </option>
         <option name="CONSOLE_ERROR_OUTPUT">
             <value>
-                <option name="FOREGROUND" value="bd6565" />
+                <option name="FOREGROUND" value="e87979" />
             </value>
         </option>
         <option name="CONSOLE_NORMAL_OUTPUT">
@@ -194,7 +274,7 @@
         </option>
         <option name="DEFAULT_BLOCK_COMMENT">
             <value>
-                <option name="FOREGROUND" value="45484c" />
+                <option name="FOREGROUND" value="7a7e85" />
             </value>
         </option>
         <option name="DEFAULT_BRACES">
@@ -237,7 +317,7 @@
         </option>
         <option name="DEFAULT_DOC_COMMENT_TAG_VALUE">
             <value>
-                <option name="FOREGROUND" value="45484c" />
+                <option name="FOREGROUND" value="7a7e85" />
             </value>
         </option>
         <option name="DEFAULT_DOC_MARKUP">
@@ -300,7 +380,7 @@
         </option>
         <option name="DEFAULT_LINE_COMMENT">
             <value>
-                <option name="FOREGROUND" value="45484c" />
+                <option name="FOREGROUND" value="7a7e85" />
             </value>
         </option>
         <option name="DEFAULT_METADATA">
@@ -914,7 +994,7 @@
         </option>
         <option name="YAML_COMMENT">
             <value>
-                <option name="FOREGROUND" value="45484c" />
+                <option name="FOREGROUND" value="7a7e85" />
                 <option name="FONT_TYPE" value="2" />
             </value>
         </option>
