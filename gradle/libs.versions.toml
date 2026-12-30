@@ -6,7 +6,7 @@ kotlin = "2.5.0"
 changelog = "2.5.0"
 gradleIntelliJPlatformPlugin = "2.20.1"
 gradleIntelliJPlatformMigrationPlugin = "2.20.1"
-qodana = "2025.1.1"
+qodana = "2026.3.4"
 kover = "0.9.11"
 jte = "3.2.1"
 
