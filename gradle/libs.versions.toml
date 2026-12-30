@@ -8,7 +8,7 @@ gradleIntelliJPlatformPlugin = "2.20.1"
 gradleIntelliJPlatformMigrationPlugin = "2.20.1"
 qodana = "2025.1.1"
 kover = "0.9.11"
-jte = "3.2.1"
+jte = "3.2.5"
 
 [libraries]
 jte = { group = "gg.jte", name = "jte-kotlin", version.ref = "jte" }
